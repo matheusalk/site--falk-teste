@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Falk Company | Marketing Estratégico de Alta Performance</title>
+    <meta name="description" content="A Falk Company transforma anúncios em clientes reais através de tráfego pago, funis de vendas e landing pages de alta conversão.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="index.css">
+    
+    <!-- Icons (Lucide) -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="icon" type="image/x-icon" href="Gemini_Generated_Image_yy3s0oyy3s0oyy3s-Photoroom.png">
+</head>
+<body>
+    <div class="glow-bg">
+        <div class="glow-blob blob-1"></div>
+        <div class="glow-blob blob-2"></div>
+    </div>
+
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="#" class="logo">
+                <img src="Gemini_Generated_Image_yy3s0oyy3s0oyy3s-Photoroom.png" alt="Falk Company Logo" style="height: 65px;">
+            </a>
+            <div class="nav-group">
+                <a href="#metodologia" class="nav-link">Método</a>
+                <a href="#servicos" class="nav-link">Serviços</a>
+                <a href="#garantia" class="nav-link">Garantia</a>
+                <a href="#faq" class="nav-link">FAQ</a>
+            </div>
+            <div class="nav-group cta-group">
+                <a href="https://wa.me/5551991855705" class="btn btn-primary btn-sm">Falar Agora</a>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="section-padding hero" id="home">
+            <video id="hero-video" autoplay muted loop playsinline>
+                <source src="grok-video-0f15915a-e3dd-421a-81e9-ecb41a491cea (2).mp4" type="video/mp4">
+            </video>
+            <div class="noise-overlay"></div>
+            <div class="hero-overlay"></div>
+            <div class="container">
+                <div class="hero-content" style="text-align: center; max-width: 900px; margin: 0 auto; position: relative; z-index: 10;">
+                    <span class="section-label reveal reveal-up">Agência de Marketing Estratégico</span>
+                    <h1 class="reveal reveal-up stagger-1" style="font-size: clamp(40px, 8vw, 80px); margin-bottom: 24px;">VOCÊ ESTÁ PAGANDO POR ANÚNCIOS. MAS ESTÁ RECEBENDO <span style="color: var(--primary-color)">CLIENTES?</span></h1>
+                    <p class="section-desc reveal reveal-up stagger-2" style="margin-bottom: 40px; font-size: 20px;">A <strong>Falk Company</strong> cuida de tudo — do tráfego pago ao fechamento — para que você foque no que realmente importa: o seu negócio.</p>
+                    <div class="cta-actions flex-center reveal reveal-up stagger-3" style="gap: 16px;">
+                        <a href="https://wa.me/5551991855705" class="btn btn-primary lg">Quero Atrair Mais Clientes</a>
+                        <a href="#metodologia" class="btn btn-outline lg">Ver Método</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Method Section -->
+        <section class="section-padding" id="metodologia">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-label reveal">Como Trabalhamos</span>
+                    <h2 class="section-title reveal">O MÉTODO FALK</h2>
+                    <p class="section-desc reveal">Marketing que pensa antes de agir. Estratégias construídas do zero para o seu mercado.</p>
+                </div>
+
+                <div class="grid-3">
+                    <div class="card glass-effect reveal reveal-up stagger-1">
+                        <span style="font-size: 32px; font-weight: 800; color: var(--primary-color); opacity: 0.3; display: block; margin-bottom: 16px;">01</span>
+                        <h3>Diagnóstico Estratégico</h3>
+                        <p>Entendemos quem é seu cliente ideal e onde estão as oportunidades que sua concorrência ignora.</p>
+                    </div>
+                    <div class="card glass-effect reveal reveal-up stagger-2">
+                        <span style="font-size: 32px; font-weight: 800; color: var(--primary-color); opacity: 0.3; display: block; margin-bottom: 16px;">02</span>
+                        <h3>Construção do Funil</h3>
+                        <p>Estruturamos o caminho completo: da primeira impressão do anúncio até a decisão de compra.</p>
+                    </div>
+                    <div class="card glass-effect reveal reveal-up stagger-3">
+                        <span style="font-size: 32px; font-weight: 800; color: var(--primary-color); opacity: 0.3; display: block; margin-bottom: 16px;">03</span>
+                        <h3>Tráfego com Intenção</h3>
+                        <p>Campanhas no Meta e Google com segmentação cirúrgica para atingir quem realmente compra.</p>
+                    </div>
+                    <div class="card glass-effect reveal reveal-up stagger-4">
+                        <span style="font-size: 32px; font-weight: 800; color: var(--primary-color); opacity: 0.3; display: block; margin-bottom: 16px;">04</span>
+                        <h3>Páginas que Convertem</h3>
+                        <p>Criamos e otimizamos suas landing pages. Testamos tudo para maximizar cada visita.</p>
+                    </div>
+                    <div class="card glass-effect reveal reveal-up stagger-5">
+                        <span style="font-size: 32px; font-weight: 800; color: var(--primary-color); opacity: 0.3; display: block; margin-bottom: 16px;">05</span>
+                        <h3>Conteúdo & Presença</h3>
+                        <p>Sua marca consistente nas redes com edição de vídeos e copy que constroem autoridade.</p>
+                    </div>
+                    <div class="card glass-effect reveal reveal-up stagger-6">
+                        <span style="font-size: 32px; font-weight: 800; color: var(--primary-color); opacity: 0.3; display: block; margin-bottom: 16px;">06</span>
+                        <h3>Análise & Otimização</h3>
+                        <p>Revisamos dados mensalmente, ajustamos processos e escalamos o que traz lucro.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Brand Identity Section -->
+        <section class="section-padding brand-identity">
+            <div class="container">
+                <div class="brand-grid">
+                    <div class="brand-image reveal reveal-left">
+                        <img src="brand-identity.png" alt="Falk Company Brand Identity">
+                    </div>
+                    <div class="brand-content reveal reveal-right stagger-1">
+                        <span class="section-label" style="color: #666;">Identidade de Marca</span>
+                        <h2>EXCELÊNCIA EM CADA DETALHE</h2>
+                        <p>A Falk Company não é apenas uma agência; é o padrão ouro em estratégia digital. Combinamos design de classe mundial com inteligência de dados para posicionar sua marca no topo.</p>
+                        <p style="margin-top: 20px;">Cada pixel, cada linha de copy e cada centavo investido é planejado para refletir a autoridade que o seu negócio merece.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Audit Section -->
+        <section class="section-padding" style="background: rgba(59, 130, 246, 0.03);">
+            <div class="container">
+                <div class="grid-3" style="grid-template-columns: 1fr 1.2fr; align-items: center; gap: 60px;">
+                    <div class="reveal reveal-left">
+                        <span class="section-label">Pré-Diagnóstico Gratuito</span>
+                        <h2 class="section-title">DESCUBRA O QUE ESTÁ TRAVANDO SEU CRESCIMENTO</h2>
+                        <p class="section-desc" style="margin: 0; margin-bottom: 32px;">Sem compromisso. Uma análise honesta do seu negócio antes de qualquer contrato.</p>
+                        <a href="https://wa.me/5551991855705" class="btn btn-primary">Garantir Meu Diagnóstico Gratuito</a>
+                    </div>
+                    <div class="card diagnosis-card reveal reveal-right stagger-1">
+                        <div class="glow-point" style="top: -50px; right: -50px; opacity: 0.5;"></div>
+                        <ul style="list-style: none; display: flex; flex-direction: column; gap: 20px;">
+                            <li style="display: flex; gap: 12px;" class="reveal reveal-up stagger-2"><i data-lucide="check-circle" color="var(--primary-color)"></i> Posicionamento nas redes sociais e Google</li>
+                            <li style="display: flex; gap: 12px;" class="reveal reveal-up stagger-3"><i data-lucide="check-circle" color="var(--primary-color)"></i> Gargalos no funil de vendas atual</li>
+                            <li style="display: flex; gap: 12px;" class="reveal reveal-up stagger-4"><i data-lucide="check-circle" color="var(--primary-color)"></i> Qualidade de anúncios e taxas de conversão</li>
+                            <li style="display: flex; gap: 12px;" class="reveal reveal-up stagger-5"><i data-lucide="check-circle" color="var(--primary-color)"></i> Perfil real do público-alvo com eficiência</li>
+                            <li style="display: flex; gap: 12px;" class="reveal reveal-up stagger-6"><i data-lucide="check-circle" color="var(--primary-color)"></i> Oportunidades não aproveitadas</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="section-padding" id="servicos">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-label reveal">Nossas Soluções</span>
+                    <h2 class="section-title reveal">TUDO EM UM LUGAR SÓ</h2>
+                    <p class="section-desc reveal">Integramos todos os pilares do marketing para que você não precise lidar com múltiplos fornecedores.</p>
+                </div>
+
+                <div class="grid-3">
+                    <div class="card reveal reveal-up stagger-1">
+                        <div style="width: 48px; height: 48px; background: rgba(59, 130, 246, 0.1); border-radius: 12px; display: flex; align-items: center; justify-content: center; margin-bottom: 24px;">
+                            <i data-lucide="trending-up" color="var(--primary-color)"></i>
+                        </div>
+                        <h3>Tráfego Pago Estratégico</h3>
+                        <p>Gestão profissional de Meta e Google Ads. Cada real investido com propósito definido.</p>
+                    </div>
+                    <div class="card reveal reveal-up stagger-2">
+                        <div style="width: 48px; height: 48px; background: rgba(59, 130, 246, 0.1); border-radius: 12px; display: flex; align-items: center; justify-content: center; margin-bottom: 24px;">
+                            <i data-lucide="target" color="var(--primary-color)"></i>
+                        </div>
+                        <h3>Funil de Vendas</h3>
+                        <p>O caminho que transforma desconhecidos em clientes fiéis com consistência.</p>
+                    </div>
+                    <div class="card reveal reveal-up stagger-3">
+                        <div style="width: 48px; height: 48px; background: rgba(59, 130, 246, 0.1); border-radius: 12px; display: flex; align-items: center; justify-content: center; margin-bottom: 24px;">
+                            <i data-lucide="layout" color="var(--primary-color)"></i>
+                        </div>
+                        <h3>Landing Pages</h3>
+                        <p>Páginas de alta conversão otimizadas para transformar tráfego em vendas.</p>
+                    </div>
+                    <div class="card reveal reveal-up stagger-4">
+                        <div style="width: 48px; height: 48px; background: rgba(59, 130, 246, 0.1); border-radius: 12px; display: flex; align-items: center; justify-content: center; margin-bottom: 24px;">
+                            <i data-lucide="users" color="var(--primary-color)"></i>
+                        </div>
+                        <h3>Gestão de Redes</h3>
+                        <p>Presença profissional e constante. Artes e copy que comunicam autoridade.</p>
+                    </div>
+                    <div class="card reveal reveal-up stagger-5">
+                        <div style="width: 48px; height: 48px; background: rgba(59, 130, 246, 0.1); border-radius: 12px; display: flex; align-items: center; justify-content: center; margin-bottom: 24px;">
+                            <i data-lucide="video" color="var(--primary-color)"></i>
+                        </div>
+                        <h3>Edição de Mídias</h3>
+                        <p>Vídeos e artes visuais alinhadas à sua marca para Reels, Stories e Feed.</p>
+                    </div>
+                    <div class="card reveal reveal-up stagger-6">
+                        <div style="width: 48px; height: 48px; background: rgba(59, 130, 246, 0.1); border-radius: 12px; display: flex; align-items: center; justify-content: center; margin-bottom: 24px;">
+                            <i data-lucide="shield-check" color="var(--primary-color)"></i>
+                        </div>
+                        <h3>Marketing Estratégico</h3>
+                        <p>Posicionamento de marca que atrai quem realmente importa para o seu lucro.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Guarantee Section -->
+        <section class="section-padding" id="garantia" style="position: relative; overflow: hidden; background: #000;">
+            <div class="glow-blob" style="top: 50%; left: 50%; width: 800px; height: 800px; transform: translate(-50%, -50%); opacity: 0.1;"></div>
+            <div class="container" style="position: relative; z-index: 1; text-align: center;">
+                <h2 class="section-title reveal" style="font-size: clamp(32px, 6vw, 64px);">ENQUANTO OUTROS ENTREGAM RELATÓRIO, NÓS ENTREGAMOS <span style="color: var(--primary-color)">VENDAS.</span></h2>
+                <p class="section-desc reveal" style="margin-bottom: 40px;">Não prometemos milagre. Prometemos método e honestidade. Se nos primeiros 30 dias não houver evolução, ajustamos sem desculpas.</p>
+                
+                <div class="card glass-effect reveal reveal-scale guarantee-card">
+                    <div class="guarantee-grid">
+                        <div class="guarantee-content reveal reveal-left stagger-1">
+                            <span class="section-label">Garantia de 7 Dias</span>
+                            <h3 style="font-size: 32px; margin-bottom: 20px;">7 DIAS DE GARANTIA TOTAL</h3>
+                            <p style="margin-bottom: 30px;">Se em 7 dias você sentir que não foi a decisão certa — a gente resolve sem burocracia e sem custo adicional.</p>
+                            <a href="https://wa.me/5551991855705" class="btn btn-primary">Começar Meu Teste</a>
+                        </div>
+                        <div class="guarantee-image reveal reveal-right stagger-2">
+                            <img src="Gemini_Generated_Image_2ppu212ppu212ppu-Photoroom.png" alt="Falk Company Guarantee">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- FAQ Section -->
+        <section class="section-padding" id="faq">
+            <div class="container" style="max-width: 800px;">
+                <div class="section-header">
+                    <span class="section-label reveal">Dúvidas Frequentes</span>
+                    <h2 class="section-title reveal">AINDA COM DÚVIDAS?</h2>
+                </div>
+
+                <div class="faq-list">
+                    <div class="faq-item reveal reveal-up stagger-1">
+                        <button class="faq-trigger">
+                            <h4>Quanto tempo para ver resultados?</h4>
+                            <i data-lucide="chevron-down" class="faq-icon"></i>
+                        </button>
+                        <div class="faq-content">
+                            <p>Depende do estágio atual. Clientes com presença digital veem movimentação em 2 a 4 semanas. Para negócios do zero, a base sólida leva de 60 a 90 dias.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item reveal reveal-up stagger-2">
+                        <button class="faq-trigger">
+                            <h4>Preciso ter um orçamento alto?</h4>
+                            <i data-lucide="chevron-down" class="faq-icon"></i>
+                        </button>
+                        <div class="faq-content">
+                            <p>Não. O importante é a inteligência da aplicação. Vamos conversar sobre o que faz sentido para sua realidade atual.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item reveal reveal-up stagger-3">
+                        <button class="faq-trigger">
+                            <h4>Vou precisar acompanhar tudo de perto?</h4>
+                            <i data-lucide="chevron-down" class="faq-icon"></i>
+                        </button>
+                        <div class="faq-content">
+                            <p>No início precisamos do seu contexto. Depois, a operação é nossa. Você recebe relatórios e aprova o que for necessário em reuniões mensais.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item reveal reveal-up stagger-4">
+                        <button class="faq-trigger">
+                            <h4>Trabalham com contratos longos?</h4>
+                            <i data-lucide="chevron-down" class="faq-icon"></i>
+                        </button>
+                        <div class="faq-content">
+                            <p>Trabalhamos com ciclos de 3 meses para resultados reais. Nossa retenção vem do lucro gerado, não de cláusulas.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item reveal reveal-up stagger-5">
+                        <button class="faq-trigger">
+                            <h4>E se eu já tiver uma agência?</h4>
+                            <i data-lucide="chevron-down" class="faq-icon"></i>
+                        </button>
+                        <div class="faq-content">
+                            <p>Fazemos a transição de forma organizada. Mostramos a diferença na prática através de dados e resultados palpáveis.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final CTA -->
+        <section class="cta-final" id="contato" style="position: relative; overflow: hidden;">
+            <video id="cta-video" class="cta-bg-video" muted playsinline>
+                <source src="0318 (1)(1).mp4" type="video/mp4">
+            </video>
+            <div class="cta-overlay"></div>
+            <div class="container cta-text-container" style="text-align: center; position: relative; z-index: 10;">
+                <h2 class="section-title reveal reveal-up stagger-1" style="font-size: clamp(40px, 8vw, 96px);">A DECISÃO DE CRESCER COMEÇA AQUI.</h2>
+                <p class="section-desc reveal reveal-up stagger-2" style="margin-bottom: 48px;">Se algo fez sentido até aqui — esse é o momento. Só uma conversa honesta.</p>
+                <div class="reveal reveal-up stagger-3">
+                    <a href="https://wa.me/5551991855705" class="btn btn-primary lg">Falar com a Falk agora</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer style="padding: 60px 0; border-top: 1px solid var(--border-color); background: #000;" class="reveal reveal-up">
+        <div class="container" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 40px;">
+            <div class="footer-logo reveal reveal-left stagger-1">
+                <a href="#"><img src="Gemini_Generated_Image_yy3s0oyy3s0oyy3s-Photoroom.png" alt="Falk Company Footer Logo" style="height: 65px;"></a>
+                <p style="color: var(--text-muted); margin-top: 12px; font-size: 14px;">© 2026 Falk Company. Todos os direitos reservados.</p>
+            </div>
+            <div style="display: flex; gap: 32px;" class="reveal reveal-right stagger-2">
+                <a href="#" class="nav-link">Privacidade</a>
+                <a href="#" class="nav-link">Termos</a>
+                <a href="https://wa.me/5551991855705" class="nav-link">Contato</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Initialize Icons
+        lucide.createIcons();
+
+        // Navbar scroll effect
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                nav.classList.add('scrolled');
+            } else {
+                nav.classList.remove('scrolled');
+            }
+        });
+
+        // Reveal on scroll
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+        // FAQ Toggle
+        document.querySelectorAll('.faq-trigger').forEach(button => {
+            button.addEventListener('click', () => {
+                const item = button.parentElement;
+                item.classList.toggle('active');
+            });
+        });
+
+        // Hero Video Playback Speed (Slow Motion)
+        const video = document.getElementById('hero-video');
+        if (video) {
+            video.playbackRate = 1.0;
+        }
+
+        // CTA Video and Text Animation Logic
+        const ctaSection = document.getElementById('contato');
+        const ctaVideo = document.getElementById('cta-video');
+        const ctaTextContainer = document.querySelector('.cta-text-container');
+        let ctaAnimated = false;
+
+        const ctaObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting && !ctaAnimated) {
+                    ctaAnimated = true; // Ensure it only happens once
+                    if (ctaVideo) {
+                        ctaVideo.play().catch(e => console.log("Autoplay blocked", e));
+                        
+                        // Wait 5 seconds after video starts to animate the text
+                        setTimeout(() => {
+                            ctaTextContainer.classList.add('start-animation');
+                        }, 5000);
+                    }
+                }
+            });
+        }, { threshold: 0.3 });
+
+        if (ctaSection) {
+            ctaObserver.observe(ctaSection);
+        }
+
+        // Mouse tracking for cards glow
+        document.querySelectorAll('.card').forEach(card => {
+            card.addEventListener('mousemove', e => {
+                const rect = card.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                card.style.setProperty('--mouse-x', `${x}px`);
+                card.style.setProperty('--mouse-y', `${y}px`);
+            });
+        });
+    </script>
+</body>
+</html>
